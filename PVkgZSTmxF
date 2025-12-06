@@ -1,0 +1,21 @@
+import random
+
+list_numbers = []
+
+for _ in range(10):
+    list_numbers.append(random.randint(1, 100))
+
+sorted_numbers = sorted(list_numbers)
+
+print("List of random numbers:", list_numbers)
+print("Sorted list of random numbers:", sorted_numbers)
+
+max_number = max(list_numbers)
+min_number = min(list_numbers)
+
+print("Max number in the list:", max_number)
+print("Min number in the list:", min_number)
+
+average = sum(list_numbers) / len(list_numbers)
+
+print("Average of the numbers in the list:", average)
